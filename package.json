@@ -1,0 +1,9 @@
+{
+  "name": "study-quest-multiplayer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Collaborative English classroom game for 30-50 mobile players",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"qrcode": "^1.5.4", "ws": "^8.18.0"}
+}
